@@ -8,7 +8,7 @@ We are currently rewarding members who contribute content for the following page
 |-----------------|-----------------|-----------------|-----------------|-----------------|
 |[Bank](http://rainbowsixbootcamp.com/advanced-training/map/bank/)|[bank.md](/christophermancini/rainbow-six-bootcamp/blob/master/content/advanced-training/map/bank.md)|$20|$10|10,000 pageviews/30 days|
 |[Chalet](http://rainbowsixbootcamp.com/advanced-training/map/chalet/)|[chalet.md](/christophermancini/rainbow-six-bootcamp/blob/master/content/advanced-training/map/chalet.md)|$20|$10|10,000 pageviews/30 days|
-|[Clubhouse](http://rainbowsixbootcamp.com/advanced-training/map/bank/)|[bank.md](/christophermancini/rainbow-six-bootcamp/blob/master/content/advanced-training/map/bank.md)|$20|$10|10,000 pageviews/30 days|
+|[Clubhouse](http://rainbowsixbootcamp.com/advanced-training/map/clubhouse/)|[clubhouse.md](/christophermancini/rainbow-six-bootcamp/blob/master/content/advanced-training/map/clubhouse.md)|$20|$10|10,000 pageviews/30 days|
 |[Consulate](http://rainbowsixbootcamp.com/advanced-training/map/consulate/)|[consulate.md](/christophermancini/rainbow-six-bootcamp/blob/master/content/advanced-training/map/consulate.md)|$20|$10|10,000 pageviews/30 days|
 |[Hereford Base](http://rainbowsixbootcamp.com/advanced-training/map/hereford-base/)|[hereford-base.md](/christophermancini/rainbow-six-bootcamp/blob/master/content/advanced-training/map/hereford-base.md)|$20|$10|10,000 pageviews/30 days|
 |[Kafe Dostoyevski](http://rainbowsixbootcamp.com/advanced-training/map/kafe-dostoyevski/)|[kafe-dostoyevski.md](/christophermancini/rainbow-six-bootcamp/blob/master/content/advanced-training/map/kafe-dostoyevski.md)|$20|$10|10,000 pageviews/30 days|
